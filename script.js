@@ -13,9 +13,12 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
         function orderItem(itemName) {
-            showPage('contact');
+             location.href = 'contact.html?item=' + itemName;
+        }
+        var itemName = new URLSearchParams(location.search).get('item');
+        if(itemName) {
             document.getElementById('userItem').value = itemName;
-            document.getElementById('userItem').focus();
+            document.getElementById('userQty').value = 1;
         }
         function submitOrder(event) {
             event.preventDefault();
