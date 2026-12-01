@@ -3,7 +3,6 @@
             for (var i = 0; i < sections.length; i++) {
                 sections[i].classList.remove('active');
             }
-            var target = document.getElementById('page- + pageId');
             document.getElementById('page-' + pageId).classList.add('active');
             var navButtons = document.querySelectorAll('nav button');
             for (var j = 0; j < navButtons.length; j++) {
